@@ -1,13 +1,14 @@
 {
   "name": "gacha-tracker",
   "private": true,
-  "version": "1.9.0",
+  "version": "1.9.1",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "deploy": "gh-pages -d dist"
+    "deploy": "gh-pages -d dist",
+    "test": "node test/calc.test.mjs"
   },
   "dependencies": {
     "firebase": "^11.0.0",
